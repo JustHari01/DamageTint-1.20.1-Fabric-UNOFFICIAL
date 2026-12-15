@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "damagetint",
+  "version": "${version}",
+  "name": "DamageTint (UNOFFICIAL)",
+  "description": "An unofficial Fabric 1.20.1 port of DamageTint by Polyfrost. Developed with AI assistance.",
+  "authors": ["JustHari01", "Polyfrost"],
+  "contact": {
+    "homepage": "https://github.com/JustHari01/DamageTint-1.20.1-Fabric-UNOFFICIAL",
+    "sources": "https://github.com/JustHari01/DamageTint-1.20.1-Fabric-UNOFFICIAL",
+    "issues": "https://github.com/JustHari01/DamageTint-1.20.1-Fabric-UNOFFICIAL/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["org.polyfrost.damagetint.DamageTintEntrypoint"]
+  },
+  "mixins": ["mixins.damagetint.json"],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.1",
+    "fabric-api": "*",
+    "yet_another_config_lib_v3": ">=3.4.4",
+    "mixinextras": ">=0.3.5"
+  }
+}

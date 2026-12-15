@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.polyfrost.damagetint.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.damagetint.refmap.json",
+  "client": [
+    "client.Mixin_ClientPacketListener",
+    "client.Mixin_EnderDragonRenderer",
+    "client.Mixin_LivingEntity",
+    "client.Mixin_LivingEntityRenderer",
+    "client.Mixin_ModifyTintColor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
