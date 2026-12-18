@@ -6,10 +6,11 @@ It keeps the original damage flash customization: choose the tint and opacity, u
 
 ## Requirements
 
-- Minecraft 1.20.1 with Fabric Loader
+- Minecraft 1.20.1 with Fabric Loader 0.15.11 or newer
 - Fabric API
 - YetAnotherConfigLib (YACL) 3.4.4 or later for 1.20.1
-- MixinExtras 0.3.5 or later
+
+Fabric Loader 0.15.11 or newer bundles MixinExtras 0.3.5 or later. No separate MixinExtras JAR is required.
 
 ## Attribution and license
 
