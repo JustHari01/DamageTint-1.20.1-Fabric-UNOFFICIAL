@@ -44,6 +44,7 @@ processResources {
 }
 
 jar {
+    from('LICENSE-GPL-3.0.txt', 'NOTICE.md')
     from('LICENSE') {
         rename { 'LICENSE_damagetint-unofficial' }
     }

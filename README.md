@@ -13,7 +13,7 @@ It keeps the original damage flash customization: choose the tint and opacity, u
 
 ## Attribution and license
 
-Based on DamageTint by Polyfrost. The source is available at [Polyfrost/DamageTint](https://github.com/Polyfrost/DamageTint). This backport is distributed under the same LGPL-3.0-only license; see [LICENSE](LICENSE).
+Based on DamageTint by Polyfrost. The source is available at [Polyfrost/DamageTint](https://github.com/Polyfrost/DamageTint). This backport is distributed under the same LGPL-3.0-only license; see [LICENSE](LICENSE) and [GPL-3.0](LICENSE-GPL-3.0.txt).
 
 This backport replaces the unavailable OneConfig 1.20.1 integration with YACL and uses a Fabric keybind for its settings screen. Mace-specific tinting is omitted because Minecraft 1.20.1 has no mace damage type.
 
